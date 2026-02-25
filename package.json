@@ -1,0 +1,32 @@
+{
+  "name": "@aslink/mcp-server-kintone",
+  "version": "0.1.0",
+  "description": "MCP Server for kintone API - AI Agentがkintoneを操作するための標準インターフェース",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "mcp-server-kintone": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "kintone",
+    "cybozu",
+    "ai-agent",
+    "model-context-protocol",
+    "japan"
+  ],
+  "author": "AS LINK <info@aslink.co>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aslink-ai/mcp-server-kintone"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.0.0"
+  }
+}
